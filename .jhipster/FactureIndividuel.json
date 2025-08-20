@@ -1,0 +1,146 @@
+{
+    "fluentMethods": true,
+    "clientRootFolder": "sitfac",
+    "relationships": [],
+    "fields": [
+        {
+            "fieldName": "numero",
+            "fieldType": "String",
+            "fieldValidateRules": [
+                "required"
+            ]
+        },
+        {
+            "fieldName": "insertUserId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "updateUserId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "version",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "modeIdentification",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "typePiece",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "nimeroPiece",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "montant",
+            "fieldType": "Double"
+        },
+        {
+            "fieldName": "personnePhysiqueId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "prestataireId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "pointPrestationId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "assureurId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "serviceId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "accompagnantNom",
+            "fieldType": "String",
+            "fieldValidateRules": []
+        },
+        {
+            "fieldName": "accompagnantPrenom",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "accompagnantCni",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "accompagnantRelation",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "accompagnantTel",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "serviceTraitant",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "ticketModerateur",
+            "fieldType": "Double"
+        },
+        {
+            "fieldName": "tiersPayant",
+            "fieldType": "Double"
+        },
+        {
+            "fieldName": "natureFacture",
+            "fieldType": "NatureFacture",
+            "fieldValues": "MEDICAMENT,PRESTATION"
+        },
+        {
+            "fieldName": "dataObject",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "etat",
+            "fieldType": "EtatFactureIndiv",
+            "fieldValues": "GENEREE,ENVOYEE,TRAITEE"
+        },
+        {
+            "fieldName": "isAccepted",
+            "fieldType": "Boolean"
+        },
+        {
+            "fieldName": "typeBeneficiaireId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "pointFacturationId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "insertDate",
+            "fieldType": "Instant"
+        },
+        {
+            "fieldName": "updateDate",
+            "fieldType": "Instant"
+        },
+        {
+            "fieldName": "dateEmission",
+            "fieldType": "Instant"
+        },
+        {
+            "fieldName": "dateReception",
+            "fieldType": "Instant"
+        }
+    ],
+    "changelogDate": "20190417160318",
+    "dto": "mapstruct",
+    "searchEngine": false,
+    "service": "serviceClass",
+    "entityTableName": "facture_individuel",
+    "databaseType": "sql",
+    "jpaMetamodelFiltering": false,
+    "pagination": "pagination",
+    "microserviceName": "sitfac"
+}

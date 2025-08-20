@@ -1,0 +1,60 @@
+{
+    "fluentMethods": true,
+    "clientRootFolder": "sitfac",
+    "relationships": [],
+    "fields": [
+        {
+            "fieldName": "code",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "specialityCode",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "serviceCode",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "recipientCode",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "insuredCode",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "beneficiaireCode",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "preferredDay",
+            "fieldType": "LocalDate"
+        },
+        {
+            "fieldName": "preferredMoment",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "startTime",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "finishTime",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "status",
+            "fieldType": "Integer"
+        }
+    ],
+    "changelogDate": "20200420164602",
+    "dto": "mapstruct",
+    "searchEngine": false,
+    "service": "serviceClass",
+    "entityTableName": "rendez_vous",
+    "databaseType": "sql",
+    "jpaMetamodelFiltering": false,
+    "pagination": "pagination",
+    "microserviceName": "sitfac"
+}

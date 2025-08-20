@@ -1,0 +1,40 @@
+{
+    "fluentMethods": true,
+    "clientRootFolder": "sitfac",
+    "relationships": [
+        {
+            "relationshipName": "factureGlobale",
+            "otherEntityName": "factureGlobale",
+            "relationshipType": "many-to-one",
+            "relationshipValidateRules": [
+                "required"
+            ],
+            "otherEntityField": "id",
+            "otherEntityRelationshipName": "detailFactureGlobal",
+            "otherEntityRelationshipNameUndefined": false
+        },
+        {
+            "relationshipName": "factureIndividuel",
+            "otherEntityName": "factureIndividuel",
+            "relationshipType": "one-to-one",
+            "relationshipValidateRules": [
+                "required"
+            ],
+            "otherEntityField": "id",
+            "ownerSide": true,
+            "useJPADerivedIdentifier": false,
+            "otherEntityRelationshipName": "detailFactureGlobal",
+            "otherEntityRelationshipNameUndefined": false
+        }
+    ],
+    "fields": [],
+    "changelogDate": "20190417160313",
+    "dto": "mapstruct",
+    "searchEngine": false,
+    "service": "serviceClass",
+    "entityTableName": "detail_facture_global",
+    "databaseType": "sql",
+    "jpaMetamodelFiltering": false,
+    "pagination": "pagination",
+    "microserviceName": "sitfac"
+}

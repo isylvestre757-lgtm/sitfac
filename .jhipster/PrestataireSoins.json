@@ -1,0 +1,92 @@
+{
+    "fluentMethods": true,
+    "clientRootFolder": "sitfac",
+    "relationships": [
+        {
+            "relationshipName": "service",
+            "otherEntityName": "services",
+            "relationshipType": "many-to-one",
+            "otherEntityField": "id",
+            "otherEntityRelationshipName": "prestataireSoins"
+        }
+    ],
+    "fields": [
+        {
+            "fieldName": "nom",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "prenom",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "sexe",
+            "fieldType": "Sexe",
+            "fieldValues": "HOMME,FEMME"
+        },
+        {
+            "fieldName": "adresse",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "telephone",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "dateNaissance",
+            "fieldType": "LocalDate"
+        },
+        {
+            "fieldName": "email",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "typePiece",
+            "fieldType": "TypePiece",
+            "fieldValues": "CNI,PASSPORT,PERMIS,CARTE_CONSULAIRE"
+        },
+        {
+            "fieldName": "piece",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "etat",
+            "fieldType": "EtatPrestataireSoins",
+            "fieldValues": "ACTIF,DESACTIF"
+        },
+        {
+            "fieldName": "dateCreation",
+            "fieldType": "Instant"
+        },
+        {
+            "fieldName": "idUserInsert",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "dateLastUpdate",
+            "fieldType": "Instant"
+        },
+        {
+            "fieldName": "idLastUserUpdate",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "specialiteId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "specialite",
+            "fieldType": "String"
+        }
+    ],
+    "changelogDate": "20210714132157",
+    "dto": "mapstruct",
+    "searchEngine": false,
+    "service": "serviceClass",
+    "entityTableName": "prestataire_soins",
+    "databaseType": "sql",
+    "readOnly": false,
+    "jpaMetamodelFiltering": false,
+    "pagination": "pagination",
+    "microserviceName": "sitfac"
+}

@@ -1,0 +1,41 @@
+{
+    "fluentMethods": true,
+    "clientRootFolder": "sitfac",
+    "relationships": [
+        {
+            "relationshipName": "factureIndividuel",
+            "otherEntityName": "factureIndividuel",
+            "relationshipType": "many-to-one",
+            "otherEntityField": "id",
+            "otherEntityRelationshipNameUndefined": true,
+            "otherEntityRelationshipName": "factureIndividuelRejet"
+        },
+        {
+            "relationshipName": "motifRejetFacture",
+            "otherEntityName": "motifRejetFacture",
+            "relationshipType": "many-to-one",
+            "otherEntityField": "id",
+            "otherEntityRelationshipNameUndefined": true,
+            "otherEntityRelationshipName": "factureIndividuelRejet"
+        }
+    ],
+    "fields": [
+        {
+            "fieldName": "commentaire",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "dateRejet",
+            "fieldType": "LocalDate"
+        }
+    ],
+    "changelogDate": "20190718184047",
+    "dto": "mapstruct",
+    "searchEngine": false,
+    "service": "serviceClass",
+    "entityTableName": "facture_individuel_rejet",
+    "databaseType": "sql",
+    "jpaMetamodelFiltering": false,
+    "pagination": "pagination",
+    "microserviceName": "sitfac"
+}

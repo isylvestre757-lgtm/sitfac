@@ -1,0 +1,41 @@
+{
+    "fluentMethods": true,
+    "clientRootFolder": "sitfac",
+    "relationships": [
+        {
+            "relationshipName": "ordonnance",
+            "otherEntityName": "ordonnance",
+            "relationshipType": "many-to-one",
+            "otherEntityField": "id",
+            "otherEntityRelationshipNameUndefined": false,
+            "otherEntityRelationshipName": "detailOrdonnancePresta"
+        }
+    ],
+    "fields": [
+        {
+            "fieldName": "prestationId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "montant",
+            "fieldType": "Double"
+        },
+        {
+            "fieldName": "quantitePrescrite",
+            "fieldType": "Integer"
+        },
+        {
+            "fieldName": "quantiteFournie",
+            "fieldType": "Integer"
+        }
+    ],
+    "changelogDate": "20190603123837",
+    "dto": "mapstruct",
+    "searchEngine": false,
+    "service": "serviceClass",
+    "entityTableName": "detail_ordonnance_presta",
+    "databaseType": "sql",
+    "jpaMetamodelFiltering": false,
+    "pagination": "pagination",
+    "microserviceName": "sitfac"
+}

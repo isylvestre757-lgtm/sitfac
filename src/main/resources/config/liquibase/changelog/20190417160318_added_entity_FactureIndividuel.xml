@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:ext="http://www.liquibase.org/xml/ns/dbchangelog-ext"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.5.xsd
+                        http://www.liquibase.org/xml/ns/dbchangelog-ext http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-ext.xsd">
+
+    <property name="now" value="now()" dbms="h2"/>
+    
+    <property name="now" value="now()" dbms="mysql"/>
+    <property name="autoIncrement" value="true"/>
+
+    <property name="floatType" value="float4" dbms="postgresql, h2"/>
+    <property name="floatType" value="float" dbms="mysql, oracle, mssql"/>
+
+    <!--
+        Added the entity FactureIndividuel.
+    -->
+    <changeSet id="20190417160318-1" author="jhipster">
+        <preConditions onFail="MARK_RAN">
+	        <not>
+	            <tableExists tableName="facture_individuel"/>
+	        </not>
+	    </preConditions>
+        <createTable tableName="facture_individuel">
+            <column name="id" type="bigint" autoIncrement="${autoIncrement}">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="numero" type="varchar(255)">
+                <constraints nullable="false" />
+            </column>
+
+            <column name="insert_user_id" type="bigint">
+                <constraints nullable="true" />
+            </column>
+
+            <column name="update_user_id" type="bigint">
+                <constraints nullable="true" />
+            </column>
+
+            <column name="version" type="bigint">
+                <constraints nullable="true" />
+            </column>
+
+            <column name="mode_identification" type="varchar(255)">
+                <constraints nullable="true" />
+            </column>
+
+            <column name="type_piece" type="varchar(255)">
+                <constraints nullable="true" />
+            </column>
+
+            <column name="nimero_piece" type="varchar(255)">
+                <constraints nullable="true" />
+            </column>
+
+            <column name="montant" type="double">
+                <constraints nullable="true" />
+            </column>
+
+            <column name="personne_physique_id" type="bigint">
+                <constraints nullable="true" />
+            </column>
+
+            <column name="prestataire_id" type="bigint">
+                <constraints nullable="true" />
+            </column>
+
+            <column name="point_prestation_id" type="bigint">
+                <constraints nullable="true" />
+            </column>
+
+            <column name="assureur_id" type="bigint">
+                <constraints nullable="true" />
+            </column>
+
+            <column name="service_id" type="bigint">
+                <constraints nullable="true" />
+            </column>
+
+            <column name="accompagnant_nom" type="varchar(255)">
+                <constraints nullable="true" />
+            </column>
+
+            <column name="accompagnant_prenom" type="varchar(255)">
+                <constraints nullable="true" />
+            </column>
+
+            <column name="accompagnant_cni" type="varchar(255)">
+                <constraints nullable="true" />
+            </column>
+
+            <column name="accompagnant_relation" type="varchar(255)">
+                <constraints nullable="true" />
+            </column>
+
+            <column name="accompagnant_tel" type="varchar(255)">
+                <constraints nullable="true" />
+            </column>
+
+            <column name="service_traitant" type="varchar(255)">
+                <constraints nullable="true" />
+            </column>
+
+            <column name="ticket_moderateur" type="double">
+                <constraints nullable="true" />
+            </column>
+
+            <column name="tiers_payant" type="double">
+                <constraints nullable="true" />
+            </column>
+
+            <column name="nature_facture" type="varchar(255)">
+                <constraints nullable="true" />
+            </column>
+
+            <column name="data_object" type="varchar(255)">
+                <constraints nullable="true" />
+            </column>
+
+            <column name="etat" type="varchar(255)">
+                <constraints nullable="true" />
+            </column>
+
+            <column name="is_accepted" type="boolean">
+                <constraints nullable="true" />
+            </column>
+
+            <column name="type_beneficiaire_id" type="bigint">
+                <constraints nullable="true" />
+            </column>
+
+            <column name="point_facturation_id" type="bigint">
+                <constraints nullable="true" />
+            </column>
+
+            <column name="insert_date" type="datetime">
+                <constraints nullable="true" />
+            </column>
+
+            <column name="update_date" type="datetime">
+                <constraints nullable="true" />
+            </column>
+
+            <column name="date_emission" type="datetime">
+                <constraints nullable="true" />
+            </column>
+
+            <column name="date_reception" type="datetime">
+                <constraints nullable="true" />
+            </column>
+
+            <column name="date_prestation" type="date">
+                <constraints nullable="true" />
+            </column>
+
+            <!-- jhipster-needle-liquibase-add-column - JHipster will add columns here, do not remove-->
+        </createTable>
+        <dropDefaultValue tableName="facture_individuel" columnName="insert_date" columnDataType="datetime"/>
+        <dropDefaultValue tableName="facture_individuel" columnName="update_date" columnDataType="datetime"/>
+        <dropDefaultValue tableName="facture_individuel" columnName="date_emission" columnDataType="datetime"/>
+        <dropDefaultValue tableName="facture_individuel" columnName="date_reception" columnDataType="datetime"/>
+        <!-- <dropDefaultValue tableName="facture_individuel" columnName="date_prestation" columnDataType="datetime"/> -->
+        
+    </changeSet>
+    <!-- jhipster-needle-liquibase-add-changeset - JHipster will add changesets here, do not remove-->
+</databaseChangeLog>

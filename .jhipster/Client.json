@@ -1,0 +1,119 @@
+{
+    "fluentMethods": true,
+    "clientRootFolder": "sitfac",
+    "relationships": [
+        {
+            "relationshipName": "typeClient",
+            "otherEntityName": "typeClient",
+            "relationshipType": "many-to-one",
+            "otherEntityField": "id",
+            "otherEntityRelationshipName": "client",
+            "otherEntityRelationshipNameUndefined": false
+        }
+    ],
+    "fields": [
+        {
+            "fieldName": "nom",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "prenom",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "telephone",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "email",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "adresse",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "profession",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "personnePhysiqueId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "prestataireId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "typeBeneficiaireId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "userIdInsert",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "dateInsert",
+            "fieldType": "Instant"
+        },
+        {
+            "fieldName": "userIdUpdate",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "lastDateUpdate",
+            "fieldType": "Instant"
+        },
+        {
+            "fieldName": "numero",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "genre",
+            "fieldType": "Genre",
+            "fieldValues": "MASCULIN,FEMININ"
+        },
+        {
+            "fieldName": "dateNaissance",
+            "fieldType": "LocalDate"
+        },
+        {
+            "fieldName": "nomMere",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "prenomMere",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "prenomPere",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "cniPere",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "cniMere",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "piece",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "typePiece",
+            "fieldType": "TypePiece",
+            "fieldValues": "CNI,PASSEPORT,CARTE_HOPITAL,PERMIS,EXTRAIT_DE_NAISSANCE,CARNET_VACCINATION"
+        }
+    ],
+    "changelogDate": "20191216111214",
+    "dto": "mapstruct",
+    "searchEngine": false,
+    "service": "serviceClass",
+    "entityTableName": "client",
+    "databaseType": "sql",
+    "jpaMetamodelFiltering": false,
+    "pagination": "pagination",
+    "microserviceName": "sitfac"
+}

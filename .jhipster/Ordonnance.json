@@ -1,0 +1,55 @@
+{
+    "fluentMethods": true,
+    "clientRootFolder": "sitfac",
+    "relationships": [],
+    "fields": [
+        {
+            "fieldName": "personnePhysiqueId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "prestataireId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "numero",
+            "fieldType": "String",
+            "fieldValidateRules": []
+        },
+        {
+            "fieldName": "natureOrdonnance",
+            "fieldType": "NatureOrdonnance",
+            "fieldValues": "MEDICAMENT,PRESTATION"
+        },
+        {
+            "fieldName": "userInsertId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "userUpdateId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "etat",
+            "fieldType": "EtatOrdonnance",
+            "fieldValues": "GENERER,ENCOURS,TRAITER"
+        },
+        {
+            "fieldName": "dateDelivrance",
+            "fieldType": "Instant"
+        },
+        {
+            "fieldName": "dateLastUpdate",
+            "fieldType": "Instant"
+        }
+    ],
+    "changelogDate": "20190417160315",
+    "dto": "mapstruct",
+    "searchEngine": false,
+    "service": "serviceClass",
+    "entityTableName": "ordonnance",
+    "databaseType": "sql",
+    "jpaMetamodelFiltering": false,
+    "pagination": "pagination",
+    "microserviceName": "sitfac"
+}

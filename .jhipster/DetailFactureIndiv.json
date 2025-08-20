@@ -1,0 +1,36 @@
+{
+    "name": "DetailFactureIndiv",
+    "fields": [
+        {
+            "fieldName": "accompagnantNom",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "accompagnantPrenom",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "accompagnantCni",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "accompagnantRelation",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "accompagnantTel",
+            "fieldType": "String"
+        }
+    ],
+    "relationships": [],
+    "changelogDate": "20190417160312",
+    "entityTableName": "detail_facture_indiv",
+    "dto": "mapstruct",
+    "pagination": "pagination",
+    "service": "serviceClass",
+    "jpaMetamodelFiltering": false,
+    "fluentMethods": true,
+    "clientRootFolder": "sitfac",
+    "applications": "*",
+    "microserviceName": "sitfac"
+}

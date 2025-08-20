@@ -1,0 +1,41 @@
+{
+    "fluentMethods": true,
+    "clientRootFolder": "sitfac",
+    "relationships": [
+        {
+            "relationshipType": "many-to-one",
+            "relationshipName": "ordonnance",
+            "otherEntityName": "ordonnance",
+            "otherEntityField": "id",
+            "otherEntityRelationshipName": "detailOrdonnanceMedic",
+            "otherEntityRelationshipNameUndefined": false
+        }
+    ],
+    "fields": [
+        {
+            "fieldName": "montant",
+            "fieldType": "Double"
+        },
+        {
+            "fieldName": "medicamentId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "quantitePrescrite",
+            "fieldType": "Integer"
+        },
+        {
+            "fieldName": "quantiteFournie",
+            "fieldType": "Integer"
+        }
+    ],
+    "changelogDate": "20190417160317",
+    "dto": "mapstruct",
+    "searchEngine": false,
+    "service": "serviceClass",
+    "entityTableName": "detail_ordonnance_medic",
+    "databaseType": "sql",
+    "jpaMetamodelFiltering": false,
+    "pagination": "pagination",
+    "microserviceName": "sitfac"
+}

@@ -1,0 +1,32 @@
+{
+    "fluentMethods": true,
+    "clientRootFolder": "sitfac",
+    "relationships": [
+        {
+            "relationshipType": "many-to-one",
+            "relationshipName": "ordonnance",
+            "otherEntityName": "ordonnance",
+            "otherEntityField": "id",
+            "otherEntityRelationshipName": "detailOrdonnance",
+            "otherEntityRelationshipNameUndefined": false
+        },
+        {
+            "relationshipType": "many-to-one",
+            "relationshipName": "factureIndividuel",
+            "otherEntityName": "factureIndividuel",
+            "otherEntityField": "id",
+            "otherEntityRelationshipName": "detailOrdonnance",
+            "otherEntityRelationshipNameUndefined": false
+        }
+    ],
+    "fields": [],
+    "changelogDate": "20190417160316",
+    "dto": "mapstruct",
+    "searchEngine": false,
+    "service": "serviceClass",
+    "entityTableName": "detail_ordonnance",
+    "databaseType": "sql",
+    "jpaMetamodelFiltering": false,
+    "pagination": "pagination",
+    "microserviceName": "sitfac"
+}

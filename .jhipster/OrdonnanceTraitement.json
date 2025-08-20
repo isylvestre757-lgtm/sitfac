@@ -1,0 +1,65 @@
+{
+    "fluentMethods": true,
+    "clientRootFolder": "sitfac",
+    "relationships": [
+        {
+            "relationshipName": "ordonnance",
+            "otherEntityName": "ordonnance",
+            "relationshipType": "many-to-one",
+            "otherEntityField": "id",
+            "otherEntityRelationshipNameUndefined": false,
+            "otherEntityRelationshipName": "ordonnanceTraitement"
+        }
+    ],
+    "fields": [
+        {
+            "fieldName": "prestataireId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "prix",
+            "fieldType": "Double"
+        },
+        {
+            "fieldName": "userInsertId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "taux",
+            "fieldType": "Double"
+        },
+        {
+            "fieldName": "ticketModerateur",
+            "fieldType": "Double"
+        },
+        {
+            "fieldName": "tiersPayant",
+            "fieldType": "Double"
+        },
+        {
+            "fieldName": "quantiteFournie",
+            "fieldType": "Double"
+        },
+        {
+            "fieldName": "dateTraitement",
+            "fieldType": "Instant"
+        },
+        {
+            "fieldName": "prestationMedicamentId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "assureurId",
+            "fieldType": "Long"
+        }
+    ],
+    "changelogDate": "20190610111106",
+    "dto": "mapstruct",
+    "searchEngine": false,
+    "service": "serviceClass",
+    "entityTableName": "ordonnance_traitement",
+    "databaseType": "sql",
+    "jpaMetamodelFiltering": false,
+    "pagination": "pagination",
+    "microserviceName": "sitfac"
+}

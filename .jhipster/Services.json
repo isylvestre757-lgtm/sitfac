@@ -1,0 +1,50 @@
+{
+    "fluentMethods": true,
+    "clientRootFolder": "sitfac",
+    "relationships": [],
+    "fields": [
+        {
+            "fieldName": "code",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "libelle",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "etat",
+            "fieldType": "EtatServices",
+            "fieldValues": "ACTIF,DESACTIF"
+        },
+        {
+            "fieldName": "date_creation",
+            "fieldType": "Instant"
+        },
+        {
+            "fieldName": "id_user_insert",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "date_last_update",
+            "fieldType": "Instant"
+        },
+        {
+            "fieldName": "id_last_user_update",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "structure_id",
+            "fieldType": "Long"
+        }
+    ],
+    "changelogDate": "20210714091907",
+    "dto": "mapstruct",
+    "searchEngine": false,
+    "service": "serviceClass",
+    "entityTableName": "services",
+    "databaseType": "sql",
+    "readOnly": false,
+    "jpaMetamodelFiltering": false,
+    "pagination": "pagination",
+    "microserviceName": "sitfac"
+}

@@ -1,0 +1,81 @@
+{
+    "fluentMethods": true,
+    "clientRootFolder": "sitfac",
+    "relationships": [
+        {
+            "relationshipName": "factureGlobale",
+            "otherEntityName": "factureGlobale",
+            "relationshipType": "many-to-one",
+            "otherEntityField": "id",
+            "otherEntityRelationshipNameUndefined": false,
+            "otherEntityRelationshipName": "traitementFacture"
+        },
+        {
+            "relationshipName": "factureIndividuel",
+            "otherEntityName": "factureIndividuel",
+            "relationshipType": "many-to-one",
+            "otherEntityField": "id",
+            "otherEntityRelationshipNameUndefined": false,
+            "otherEntityRelationshipName": "traitementFacture"
+        }
+    ],
+    "fields": [
+        {
+            "fieldName": "userId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "dateTraitement",
+            "fieldType": "Instant"
+        },
+        {
+            "fieldName": "etatTraitement",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "montant",
+            "fieldType": "Double"
+        },
+        {
+            "fieldName": "ticketModerateur",
+            "fieldType": "Double"
+        },
+        {
+            "fieldName": "prestataireId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "serviceTraitant",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "assureurId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "commentaire",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "ina",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "tiersPayant",
+            "fieldType": "Double"
+        },
+        {
+            "fieldName": "assureId",
+            "fieldType": "Long"
+        }
+    ],
+    "changelogDate": "20191029190205",
+    "dto": "mapstruct",
+    "searchEngine": false,
+    "service": "serviceClass",
+    "entityTableName": "traitement_facture",
+    "databaseType": "sql",
+    "jpaMetamodelFiltering": false,
+    "pagination": "pagination",
+    "microserviceName": "sitfac"
+}

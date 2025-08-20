@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.5.xsd">
+    <!--
+        Added the constraints for entity LogTraitementFactIndiv.
+    -->
+    <changeSet id="20190623175107-2" author="jhipster">
+        
+        <addForeignKeyConstraint baseColumnNames="facture_individuel_id"
+                                 baseTableName="log_traitement_fact_indiv"
+                                 constraintName="fk_log_traitement_fact_indiv_facture_individuel_id"
+                                 referencedColumnNames="id"
+                                 referencedTableName="facture_individuel"/>
+
+        <addForeignKeyConstraint baseColumnNames="facture_globale_id"
+                                 baseTableName="log_traitement_fact_indiv"
+                                 constraintName="fk_log_traitement_fact_indiv_facture_globale_id"
+                                 referencedColumnNames="id"
+                                 referencedTableName="facture_globale"/>
+
+    </changeSet>
+</databaseChangeLog>

@@ -1,0 +1,133 @@
+{
+    "fluentMethods": true,
+    "clientRootFolder": "sitfac",
+    "relationships": [],
+    "fields": [
+        {
+            "fieldName": "code",
+            "fieldType": "String",
+            "fieldValidateRules": ["required"]
+        },
+        {
+            "fieldName": "numero",
+            "fieldType": "String",
+            "fieldValidateRules": ["required"]
+        },
+        {
+            "fieldName": "insertUserId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "updateUserId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "version",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "montant",
+            "fieldType": "Double"
+        },
+        {
+            "fieldName": "dateDebut",
+            "fieldType": "LocalDate"
+        },
+        {
+            "fieldName": "dateFin",
+            "fieldType": "LocalDate"
+        },
+        {
+            "fieldName": "prestataireId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "assureurId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "nbrFacturesIndiv",
+            "fieldType": "Integer",
+            "fieldValidateRules": ["required"]
+        },
+        {
+            "fieldName": "description",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "etat",
+            "fieldType": "EtatFactureGlobale",
+            "fieldValues": "SAISIE,GENERE,TRAITE"
+        },
+        {
+            "fieldName": "nbrPatient",
+            "fieldType": "Integer"
+        },
+        {
+            "fieldName": "tiersPayant",
+            "fieldType": "Double"
+        },
+        {
+            "fieldName": "ticketModerateur",
+            "fieldType": "Double"
+        },
+        {
+            "fieldName": "typeBeneficiaireId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "insertDate",
+            "fieldType": "Instant"
+        },
+        {
+            "fieldName": "updateDate",
+            "fieldType": "Instant"
+        },
+        {
+            "fieldName": "dateEmission",
+            "fieldType": "Instant"
+        },
+        {
+            "fieldName": "dateReception",
+            "fieldType": "Instant"
+        },
+        {
+            "fieldName": "typeStructureId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "regionId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "departementId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "communeId",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "codeDistrict",
+            "fieldType": "String"
+        },
+        {
+            "fieldName": "idUserInterventionDistrict",
+            "fieldType": "Long"
+        },
+        {
+            "fieldName": "dateInterventionDistrict",
+            "fieldType": "Instant"
+        }
+    ],
+    "changelogDate": "20190417160319",
+    "dto": "mapstruct",
+    "searchEngine": false,
+    "service": "serviceClass",
+    "entityTableName": "facture_globale",
+    "databaseType": "sql",
+    "jpaMetamodelFiltering": false,
+    "pagination": "pagination",
+    "microserviceName": "sitfac",
+    "readOnly": false
+}

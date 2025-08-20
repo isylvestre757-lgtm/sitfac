@@ -1,0 +1,544 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.8.0.final using JasperReports Library version 6.8.0-2ed8dfabb690ff337a5797129f2cd92902b0c87b  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="report6" pageWidth="595" pageHeight="842" whenNoDataType="AllSectionsNoDetail" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="be754133-efff-4ea4-bac6-9ae5067c6840">
+	<style name="TableHeader" hTextAlign="Center" hImageAlign="Center" vTextAlign="Middle" vImageAlign="Middle" isBold="true"/>
+	<style name="TableCell" hTextAlign="Center" hImageAlign="Center" vTextAlign="Middle" vImageAlign="Middle"/>
+	<style name="TableFooter" hTextAlign="Right" hImageAlign="Right" vTextAlign="Middle" vImageAlign="Middle"/>
+	<style name="Table">
+		<box>
+			<pen lineWidth="1.0"/>
+		</box>
+	</style>
+	<subDataset name="dataset1" uuid="906609d4-b590-4735-87ea-ea514f254b86">
+		<field name="montant" class="java.lang.Double"/>
+		<field name="qteNbreJour" class="java.lang.Integer"/>
+		<field name="tauxCouverture" class="java.lang.Float"/>
+		<field name="partClient" class="java.lang.Double"/>
+		<field name="partAssureur" class="java.lang.Double"/>
+		<field name="mesure" class="java.lang.String"/>
+		<field name="prestation" class="java.lang.String"/>
+		<variable name="montantTotal" class="java.lang.Double"/>
+	</subDataset>
+	<parameter name="datasource" class="net.sf.jasperreports.engine.data.JRBeanCollectionDataSource"/>
+	<parameter name="FAC_DATE" class="java.lang.String"/>
+	<parameter name="FAC_REFERENCE" class="java.lang.String"/>
+	<parameter name="ADHER_PIECE" class="java.lang.String"/>
+	<parameter name="ADHER_NOM" class="java.lang.String"/>
+	<parameter name="ADHER_PRENOM" class="java.lang.String"/>
+	<parameter name="ADHER_TELEPHONE" class="java.lang.String"/>
+	<parameter name="ADHER_INA" class="java.lang.String"/>
+	<parameter name="ADHER_CODE_ASSURE" class="java.lang.String"/>
+	<parameter name="ADHER_MATRICULE" class="java.lang.String"/>
+	<parameter name="ADHER_TYPE_BENEFICIAIRE" class="java.lang.String"/>
+	<parameter name="FAC_DATEPRES" class="java.lang.String"/>
+	<parameter name="FAC_PATHOLOGIE" class="java.lang.String"/>
+	<parameter name="FAC_PRESTATION" class="java.lang.String"/>
+	<parameter name="FAC_MONTANT" class="java.lang.String"/>
+	<parameter name="FAC_TICKET_MODERATEUR" class="java.lang.String"/>
+	<parameter name="FAC_TIERS_PAYANT" class="java.lang.String"/>
+	<parameter name="FAC_ASSUREUR" class="java.lang.String"/>
+	<parameter name="FAC_REGIME" class="java.lang.String"/>
+	<parameter name="FAC_PERIODE_COUVERTURE" class="java.lang.String"/>
+	<parameter name="FAC_PRESTATAIRE" class="java.lang.String"/>
+	<parameter name="FAC_CAISSIER" class="java.lang.String"/>
+	<parameter name="FAC_MEDECIN_TRAITANT" class="java.lang.String"/>
+	<parameter name="FAC_SERVICE_TRAITANT" class="java.lang.String"/>
+	<variable name="fourcible" class="java.lang.String">
+		<variableExpression><![CDATA[$V{fourcible}]]></variableExpression>
+	</variable>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="183" splitType="Stretch">
+			<image>
+				<reportElement x="8" y="10" width="200" height="81" uuid="df5dfa6f-4ad3-4c4e-92f0-47f468561aa9"/>
+				<imageExpression><![CDATA["src/main/resources/report/images/cmu-logo.png"]]></imageExpression>
+			</image>
+			<image hAlign="Center" isUsingCache="true">
+				<reportElement x="441" y="8" width="100" height="83" uuid="382f716b-b618-439a-9b11-979dde577c11"/>
+				<imageExpression><![CDATA["src/main/resources/report/images/logo_ministere.png"]]></imageExpression>
+			</image>
+			<staticText>
+				<reportElement x="434" y="97" width="127" height="34" forecolor="#000000" uuid="5d5fd80c-15b3-4c8a-9467-b30bc6a7dd18"/>
+				<textElement>
+					<font fontName="Arial Black" size="22" isBold="true"/>
+				</textElement>
+				<text><![CDATA[FACTURE]]></text>
+			</staticText>
+			<textField>
+				<reportElement isPrintRepeatedValues="false" mode="Opaque" x="383" y="130" width="47" height="24" uuid="9ca80d8c-5f28-4e64-b866-56287245c387"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="true" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[new java.lang.String("REF : ")]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement isPrintRepeatedValues="false" mode="Opaque" x="383" y="153" width="47" height="20" uuid="3537cae4-d41b-4811-90d7-4f1a1ce73b93"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="true" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[new java.lang.String("DATE : ")]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="426" y="153" width="136" height="20" uuid="d5b01b3d-dde1-4ecb-8ac1-4c13d7cfff21"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="false" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{FAC_DATE}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="426" y="129" width="136" height="24" uuid="ca592118-add0-4a2d-8500-26f387e81354"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="false" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{FAC_REFERENCE}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="-365" y="12" width="296" height="20" uuid="42634754-8a55-4406-94fa-c7b38c7c3c71"/>
+				<textElement verticalAlignment="Middle">
+					<font isBold="true" isUnderline="false"/>
+				</textElement>
+				<text><![CDATA[Date de la prestation : 20/08/2017]]></text>
+			</staticText>
+			<textField isStretchWithOverflow="true">
+				<reportElement isPrintRepeatedValues="false" mode="Opaque" x="-1" y="102" width="127" height="24" uuid="41a756c1-c719-401e-8e90-1f570d0a41ab"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="true" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[new java.lang.String("Montant Total : ")]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement isPrintRepeatedValues="false" mode="Opaque" x="-1" y="125" width="127" height="20" uuid="e8eab191-0a2b-4dc5-92c8-86c85b16fac8"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="true" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[new java.lang.String("Part Assureur : ")]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="122" y="125" width="198" height="20" uuid="345abfb5-97b4-4f82-9f70-ae80583deab9"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="false" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{FAC_TICKET_MODERATEUR}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="122" y="104" width="198" height="20" uuid="6e67df85-0aa6-48b3-9018-917d196de735"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="false" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{FAC_MONTANT}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement isPrintRepeatedValues="false" mode="Opaque" x="-1" y="148" width="122" height="20" uuid="2c36319f-bb67-493a-8d5a-62ed51d6a46c"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="true" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[new java.lang.String("Part Patient : ")]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="121" y="148" width="198" height="20" uuid="d8cfad47-e42b-4317-8bc9-adbb89c49be8"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="false" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{FAC_TIERS_PAYANT}]]></textFieldExpression>
+			</textField>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="24" splitType="Stretch">
+			<textField>
+				<reportElement isPrintRepeatedValues="false" mode="Opaque" x="-391" y="-121" width="147" height="20" uuid="5c1b0d11-59b9-4cbe-a4b3-2bb17cf5a772"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="true" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[new java.lang.String("Structure de santé :")]]></textFieldExpression>
+			</textField>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band height="235" splitType="Stretch">
+			<rectangle>
+				<reportElement x="0" y="45" width="555" height="87" uuid="a8963424-6650-4b52-b57e-d3aa68e03868"/>
+			</rectangle>
+			<line>
+				<reportElement positionType="Float" x="28" y="45" width="1" height="87" uuid="13cb5007-d120-4c40-a5ec-3b1874e3b3a8"/>
+			</line>
+			<staticText>
+				<reportElement mode="Opaque" x="4" y="49" width="20" height="80" backcolor="#CCCCCC" uuid="8c0c705c-3ef0-4914-94f0-87a22658dd4d"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle" rotation="Left"/>
+				<text><![CDATA[PATIENT]]></text>
+			</staticText>
+			<rectangle>
+				<reportElement x="0" y="1" width="555" height="44" uuid="47622bbd-cff5-4775-b45b-b24b0ebaed93"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="0" y="132" width="555" height="66" uuid="cd2d41c5-3f6c-4988-966e-8b91f52adcd2"/>
+			</rectangle>
+			<line>
+				<reportElement positionType="Float" x="28" y="132" width="1" height="64" uuid="baf61f7f-ceac-46c3-986c-6058c1e39332"/>
+			</line>
+			<staticText>
+				<reportElement mode="Opaque" x="4" y="136" width="20" height="58" backcolor="#CCCCCC" uuid="cd56cd36-51fd-4d55-aee8-d8d3a3d079f7"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle" rotation="Left"/>
+				<text><![CDATA[ASSUREUR]]></text>
+			</staticText>
+			<textField>
+				<reportElement isPrintRepeatedValues="false" mode="Opaque" x="-391" y="-121" width="147" height="20" uuid="e82ba63c-d27d-4981-873d-623d5455c06c"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="true" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[new java.lang.String("Structure de santé :")]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement isPrintRepeatedValues="false" mode="Opaque" x="-391" y="-121" width="147" height="20" uuid="fc382617-45ee-4639-a444-34a550cee509"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="true" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[new java.lang.String("Structure de santé :")]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement isPrintRepeatedValues="false" mode="Opaque" x="-391" y="-121" width="147" height="20" uuid="8107500b-3def-4f8a-89c1-41bfe2e6090c"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="true" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[new java.lang.String("Structure de santé :")]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement isPrintRepeatedValues="false" mode="Opaque" x="-391" y="-121" width="147" height="20" uuid="81a7570e-61ad-4326-bac4-11b1547573bb"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="true" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[new java.lang.String("Structure de santé :")]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement isPrintRepeatedValues="false" mode="Opaque" x="-391" y="-102" width="66" height="20" uuid="306b6115-5e45-4460-8582-28b11a81720e"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="true" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[new java.lang.String("Emis par : ")]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement isPrintRepeatedValues="false" mode="Opaque" x="-391" y="-102" width="66" height="20" uuid="492bccbc-a9f5-471e-b6ce-036549d83331"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="true" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[new java.lang.String("Emis par : ")]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement isPrintRepeatedValues="false" mode="Opaque" x="34" y="136" width="513" height="24" uuid="552f5645-2acb-4952-b4e6-614f860159a5"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="true" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{FAC_ASSUREUR}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement isPrintRepeatedValues="false" mode="Opaque" x="-362" y="10" width="206" height="24" uuid="7450af3d-488c-4096-99af-ee485d3de822"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="true" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[new java.lang.String("Date de la prestation : ")]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement isPrintRepeatedValues="false" mode="Opaque" x="34" y="154" width="513" height="24" uuid="2e979c90-a33e-4527-8082-b3910bd27812"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="true" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{FAC_REGIME}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement isPrintRepeatedValues="false" mode="Opaque" x="-362" y="30" width="47" height="24" uuid="66968a15-2e37-49fd-a914-8ebdd95370e5"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="true" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[new java.lang.String("REF : ")]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement isPrintRepeatedValues="false" mode="Opaque" x="34" y="49" width="274" height="19" uuid="532e9f9c-f0ce-40d7-9902-dc123f0f9cb1"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="true" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{ADHER_NOM}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement isPrintRepeatedValues="false" mode="Opaque" x="34" y="69" width="274" height="17" uuid="4e422eb6-b5b3-4867-9ea9-da215ed1e59c"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="true" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{ADHER_PRENOM}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement isPrintRepeatedValues="false" mode="Opaque" x="34" y="87" width="274" height="19" uuid="f9d9e3da-b784-4c89-bfaf-1d77b10d007a"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="true" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{ADHER_PIECE}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement isPrintRepeatedValues="false" mode="Opaque" x="34" y="105" width="274" height="24" uuid="e61dd5be-e4da-4083-8efd-80e8794a60b5"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="true" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{ADHER_TELEPHONE}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement isPrintRepeatedValues="false" mode="Opaque" x="315" y="49" width="238" height="20" uuid="97d69385-0de3-476e-a406-ffc80ebb4d47"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="true" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{ADHER_INA}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement isPrintRepeatedValues="false" mode="Opaque" x="315" y="87" width="238" height="20" uuid="ae814fc4-19f1-494a-ace0-811069081676"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="true" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{ADHER_TYPE_BENEFICIAIRE}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement isPrintRepeatedValues="false" mode="Opaque" x="315" y="69" width="238" height="18" uuid="f2a1ed6a-cecf-4075-b8af-8323b983c132"/>
+				<textElement textAlignment="Left" verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="true" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{ADHER_CODE_ASSURE}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="34" y="174" width="513" height="20" uuid="1e39ad6c-6d1e-44e8-b42d-a1980f97e6e4"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{FAC_PERIODE_COUVERTURE}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="335" y="4" width="212" height="20" uuid="0f816d82-2983-4371-887d-6ff615cc31b8"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="false" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{FAC_MEDECIN_TRAITANT}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="335" y="24" width="210" height="20" uuid="a2be6312-64ef-4f32-abd7-e00772fc8876"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="false" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{FAC_SERVICE_TRAITANT}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="4" y="4" width="311" height="20" uuid="e0c6b15c-0130-49fa-8e4a-cad72f625e78"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="false" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{FAC_PRESTATAIRE}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="4" y="24" width="311" height="20" uuid="3a4064be-22f9-4b4b-a962-f370f9631f6d"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Arial Black" size="11" isBold="false" pdfFontName="Helvetica-Bold"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$P{FAC_CAISSIER}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="0" y="200" width="127" height="35" forecolor="#000000" uuid="36d3f31a-d420-4bbc-9bd1-572a8398529a"/>
+				<textElement>
+					<font fontName="Arial Black" size="22" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Détails]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="250">
+			<componentElement>
+				<reportElement style="Table" x="0" y="3" width="555" height="240" uuid="44b97a60-b05d-4a49-ba86-d36bc55ead0f">
+					<property name="com.jaspersoft.studio.layout" value="com.jaspersoft.studio.editor.layout.HorizontalRowLayout"/>
+				</reportElement>
+				<c:table xmlns:c="http://jasperreports.sourceforge.net/jasperreports/components" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports/components http://jasperreports.sourceforge.net/xsd/components.xsd">
+					<datasetRun subDataset="dataset1" uuid="cece911d-70b4-4b87-b604-1262a1601c0c">
+						<dataSourceExpression><![CDATA[$P{datasource}]]></dataSourceExpression>
+					</datasetRun>
+					<c:column width="100" uuid="634e2804-96ad-4034-8db9-079da9a64494">
+						<c:columnHeader height="30">
+							<box>
+								<pen lineColor="#000000"/>
+								<leftPen lineWidth="1.0"/>
+								<bottomPen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement style="TableHeader" x="0" y="0" width="90" height="30" uuid="18105e5c-8adb-4c69-9434-2e7fd8c302c5"/>
+								<text><![CDATA[Prestation]]></text>
+							</staticText>
+						</c:columnHeader>
+						<c:detailCell height="15">
+							<box>
+								<leftPen lineWidth="1.0"/>
+								<bottomPen lineWidth="1.0"/>
+							</box>
+							<textField isStretchWithOverflow="true">
+								<reportElement style="TableCell" x="0" y="0" width="90" height="15" uuid="6b37d407-bf40-4a0e-b4f6-ab93c93ea3ef"/>
+								<textFieldExpression><![CDATA[$F{prestation}]]></textFieldExpression>
+							</textField>
+						</c:detailCell>
+					</c:column>
+					<c:column width="100" uuid="006dd7a1-6f21-4a33-8f2f-234425e51d05">
+						<c:columnHeader height="30">
+							<box>
+								<pen lineColor="#000000"/>
+								<leftPen lineWidth="1.0"/>
+								<bottomPen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement style="TableHeader" x="0" y="0" width="90" height="30" uuid="0ebfd77d-7cd7-480a-bbe8-961dad20c833"/>
+								<text><![CDATA[Prix Unitaire]]></text>
+							</staticText>
+						</c:columnHeader>
+						<c:detailCell height="15">
+							<box>
+								<leftPen lineWidth="1.0"/>
+								<bottomPen lineWidth="1.0"/>
+							</box>
+							<textField>
+								<reportElement style="TableCell" x="0" y="0" width="90" height="15" uuid="b68216e9-9a57-4268-99a5-98777d6fb8cd"/>
+								<textFieldExpression><![CDATA[$F{montant}]]></textFieldExpression>
+							</textField>
+						</c:detailCell>
+					</c:column>
+					<c:column width="50" uuid="64d7cdb7-c408-441a-be75-4b9ec25a3ab4">
+						<c:columnHeader height="30">
+							<box>
+								<pen lineColor="#000000"/>
+								<leftPen lineWidth="1.0"/>
+								<bottomPen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement style="TableHeader" x="0" y="0" width="50" height="30" uuid="118b1c13-6c35-46cb-9085-aff505e0ffe5"/>
+								<text><![CDATA[Quantité]]></text>
+							</staticText>
+						</c:columnHeader>
+						<c:detailCell height="15">
+							<box>
+								<leftPen lineWidth="1.0"/>
+								<bottomPen lineWidth="1.0"/>
+							</box>
+							<textField>
+								<reportElement style="TableCell" x="0" y="0" width="50" height="15" uuid="a5783383-dbd2-4806-85df-dcaef2b905a0"/>
+								<textFieldExpression><![CDATA[$F{qteNbreJour}]]></textFieldExpression>
+							</textField>
+						</c:detailCell>
+					</c:column>
+					<c:column width="55" uuid="d4b89dac-a5d4-49cb-a365-a9205c2ffacb">
+						<c:columnHeader height="30">
+							<box>
+								<pen lineColor="#000000"/>
+								<leftPen lineWidth="1.0"/>
+								<bottomPen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement style="TableHeader" x="0" y="0" width="55" height="30" uuid="a82779c3-fa04-49fc-ab50-c2d82e6df9bb"/>
+								<text><![CDATA[Taux Couverture]]></text>
+							</staticText>
+						</c:columnHeader>
+						<c:detailCell height="15">
+							<box>
+								<leftPen lineWidth="1.0"/>
+								<bottomPen lineWidth="1.0"/>
+							</box>
+							<textField>
+								<reportElement style="TableCell" x="0" y="0" width="55" height="15" uuid="95971331-b403-4723-9a7f-a515f2562081"/>
+								<textFieldExpression><![CDATA[$F{tauxCouverture}]]></textFieldExpression>
+							</textField>
+						</c:detailCell>
+					</c:column>
+					<c:column width="90" uuid="4b9b366d-b5f7-48b0-876c-799995d43994">
+						<c:columnHeader height="30">
+							<box>
+								<pen lineColor="#000000"/>
+								<leftPen lineWidth="1.0"/>
+								<bottomPen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement style="TableHeader" x="0" y="0" width="90" height="30" uuid="1e14b65e-239a-42b0-bc82-e71acf6a36bf"/>
+								<text><![CDATA[Montant total]]></text>
+							</staticText>
+						</c:columnHeader>
+						<c:detailCell height="15">
+							<box>
+								<leftPen lineWidth="1.0"/>
+								<bottomPen lineWidth="1.0"/>
+							</box>
+							<textField isStretchWithOverflow="true">
+								<reportElement style="TableCell" x="0" y="0" width="90" height="15" uuid="08660509-2349-4254-8063-79726648cac5"/>
+								<textFieldExpression><![CDATA[$F{montant}]]></textFieldExpression>
+							</textField>
+						</c:detailCell>
+					</c:column>
+					<c:column width="80" uuid="fd8fa2e8-6e93-427f-beb6-d61376b73f20">
+						<c:columnHeader height="30">
+							<box>
+								<pen lineColor="#000000"/>
+								<leftPen lineWidth="1.0"/>
+								<bottomPen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement style="TableHeader" x="0" y="0" width="80" height="30" uuid="30cf0bd6-67d7-4dc4-b6c9-138f6de90dcc"/>
+								<text><![CDATA[Part Assureur]]></text>
+							</staticText>
+						</c:columnHeader>
+						<c:detailCell height="15">
+							<box>
+								<leftPen lineWidth="1.0"/>
+								<bottomPen lineWidth="1.0"/>
+							</box>
+							<textField isStretchWithOverflow="true">
+								<reportElement style="TableCell" x="0" y="0" width="80" height="15" uuid="2d6b112b-a80c-49c3-b47b-1a1957daa48b"/>
+								<textFieldExpression><![CDATA[$F{partAssureur}]]></textFieldExpression>
+							</textField>
+						</c:detailCell>
+					</c:column>
+					<c:column width="80" uuid="9c41634c-51c0-42cc-ad99-bb05162a74b9">
+						<c:columnHeader height="30">
+							<box>
+								<pen lineColor="#000000"/>
+								<leftPen lineWidth="1.0"/>
+								<bottomPen lineWidth="1.0"/>
+							</box>
+							<staticText>
+								<reportElement style="TableHeader" x="0" y="0" width="80" height="30" uuid="31efd091-5a5d-41b5-ad51-e11c619b277a"/>
+								<text><![CDATA[Part Client]]></text>
+							</staticText>
+						</c:columnHeader>
+						<c:detailCell height="15">
+							<box>
+								<leftPen lineWidth="1.0"/>
+								<bottomPen lineWidth="1.0"/>
+							</box>
+							<textField isStretchWithOverflow="true">
+								<reportElement style="TableCell" x="0" y="0" width="80" height="15" uuid="7fce8541-ff7f-47bd-8e3c-6e39c4ba90a7"/>
+								<textFieldExpression><![CDATA[$F{partClient}]]></textFieldExpression>
+							</textField>
+						</c:detailCell>
+					</c:column>
+				</c:table>
+			</componentElement>
+		</band>
+	</detail>
+	<columnFooter>
+		<band splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="30" splitType="Stretch">
+			<staticText>
+				<reportElement x="19" y="7" width="528" height="20" uuid="e71a4b8e-c159-4d68-aee3-3e25c5ce05cb"/>
+				<textElement>
+					<font fontName="Times New Roman" size="8" isItalic="true"/>
+				</textElement>
+				<text><![CDATA[Agence de la Couverture Maladie Universelle (CMU) - Cité Keur Gorgui, Immeuble El Hadji Serigne Mérina Sylla, Dakar - Sénégal -  Tél : (+221) 33 859 15 15]]></text>
+			</staticText>
+			<line>
+				<reportElement x="10" y="4" width="535" height="1" uuid="5a08669c-9d28-4c41-90d6-73be06d2f405"/>
+			</line>
+		</band>
+	</pageFooter>
+	<summary>
+		<band splitType="Stretch"/>
+	</summary>
+</jasperReport>
