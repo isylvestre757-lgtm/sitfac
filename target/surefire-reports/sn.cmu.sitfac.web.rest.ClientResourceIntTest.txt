@@ -1,0 +1,92 @@
+-------------------------------------------------------------------------------
+Test set: sn.cmu.sitfac.web.rest.ClientResourceIntTest
+-------------------------------------------------------------------------------
+Tests run: 11, Failures: 0, Errors: 11, Skipped: 0, Time elapsed: 58.111 s <<< FAILURE! - in sn.cmu.sitfac.web.rest.ClientResourceIntTest
+equalsVerifier(sn.cmu.sitfac.web.rest.ClientResourceIntTest)  Time elapsed: 0 s  <<< ERROR!
+java.lang.IllegalStateException: Failed to load ApplicationContext
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'liquibase' defined in class path resource [sn/cmu/sitfac/config/LiquibaseConfiguration.class]: Invocation of init method failed; nested exception is liquibase.exception.ChangeLogParseException: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.ChangeLogParseException: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.ChangeLogParseException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: org.xml.sax.SAXParseException: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+
+createClientWithExistingId(sn.cmu.sitfac.web.rest.ClientResourceIntTest)  Time elapsed: 0 s  <<< ERROR!
+java.lang.IllegalStateException: Failed to load ApplicationContext
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'liquibase' defined in class path resource [sn/cmu/sitfac/config/LiquibaseConfiguration.class]: Invocation of init method failed; nested exception is liquibase.exception.ChangeLogParseException: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.ChangeLogParseException: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.ChangeLogParseException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: org.xml.sax.SAXParseException: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+
+updateClient(sn.cmu.sitfac.web.rest.ClientResourceIntTest)  Time elapsed: 0 s  <<< ERROR!
+java.lang.IllegalStateException: Failed to load ApplicationContext
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'liquibase' defined in class path resource [sn/cmu/sitfac/config/LiquibaseConfiguration.class]: Invocation of init method failed; nested exception is liquibase.exception.ChangeLogParseException: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.ChangeLogParseException: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.ChangeLogParseException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: org.xml.sax.SAXParseException: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+
+deleteClient(sn.cmu.sitfac.web.rest.ClientResourceIntTest)  Time elapsed: 0 s  <<< ERROR!
+java.lang.IllegalStateException: Failed to load ApplicationContext
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'liquibase' defined in class path resource [sn/cmu/sitfac/config/LiquibaseConfiguration.class]: Invocation of init method failed; nested exception is liquibase.exception.ChangeLogParseException: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.ChangeLogParseException: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.ChangeLogParseException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: org.xml.sax.SAXParseException: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+
+updateNonExistingClient(sn.cmu.sitfac.web.rest.ClientResourceIntTest)  Time elapsed: 0 s  <<< ERROR!
+java.lang.IllegalStateException: Failed to load ApplicationContext
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'liquibase' defined in class path resource [sn/cmu/sitfac/config/LiquibaseConfiguration.class]: Invocation of init method failed; nested exception is liquibase.exception.ChangeLogParseException: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.ChangeLogParseException: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.ChangeLogParseException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: org.xml.sax.SAXParseException: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+
+dtoEqualsVerifier(sn.cmu.sitfac.web.rest.ClientResourceIntTest)  Time elapsed: 0 s  <<< ERROR!
+java.lang.IllegalStateException: Failed to load ApplicationContext
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'liquibase' defined in class path resource [sn/cmu/sitfac/config/LiquibaseConfiguration.class]: Invocation of init method failed; nested exception is liquibase.exception.ChangeLogParseException: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.ChangeLogParseException: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.ChangeLogParseException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: org.xml.sax.SAXParseException: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+
+getNonExistingClient(sn.cmu.sitfac.web.rest.ClientResourceIntTest)  Time elapsed: 0 s  <<< ERROR!
+java.lang.IllegalStateException: Failed to load ApplicationContext
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'liquibase' defined in class path resource [sn/cmu/sitfac/config/LiquibaseConfiguration.class]: Invocation of init method failed; nested exception is liquibase.exception.ChangeLogParseException: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.ChangeLogParseException: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.ChangeLogParseException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: org.xml.sax.SAXParseException: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+
+getClient(sn.cmu.sitfac.web.rest.ClientResourceIntTest)  Time elapsed: 0.001 s  <<< ERROR!
+java.lang.IllegalStateException: Failed to load ApplicationContext
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'liquibase' defined in class path resource [sn/cmu/sitfac/config/LiquibaseConfiguration.class]: Invocation of init method failed; nested exception is liquibase.exception.ChangeLogParseException: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.ChangeLogParseException: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.ChangeLogParseException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: org.xml.sax.SAXParseException: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+
+createClient(sn.cmu.sitfac.web.rest.ClientResourceIntTest)  Time elapsed: 0 s  <<< ERROR!
+java.lang.IllegalStateException: Failed to load ApplicationContext
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'liquibase' defined in class path resource [sn/cmu/sitfac/config/LiquibaseConfiguration.class]: Invocation of init method failed; nested exception is liquibase.exception.ChangeLogParseException: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.ChangeLogParseException: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.ChangeLogParseException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: org.xml.sax.SAXParseException: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+
+testEntityFromId(sn.cmu.sitfac.web.rest.ClientResourceIntTest)  Time elapsed: 0 s  <<< ERROR!
+java.lang.IllegalStateException: Failed to load ApplicationContext
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'liquibase' defined in class path resource [sn/cmu/sitfac/config/LiquibaseConfiguration.class]: Invocation of init method failed; nested exception is liquibase.exception.ChangeLogParseException: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.ChangeLogParseException: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.ChangeLogParseException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: org.xml.sax.SAXParseException: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+
+getAllClients(sn.cmu.sitfac.web.rest.ClientResourceIntTest)  Time elapsed: 0 s  <<< ERROR!
+java.lang.IllegalStateException: Failed to load ApplicationContext
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'liquibase' defined in class path resource [sn/cmu/sitfac/config/LiquibaseConfiguration.class]: Invocation of init method failed; nested exception is liquibase.exception.ChangeLogParseException: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.ChangeLogParseException: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.SetupException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: liquibase.exception.ChangeLogParseException: Error parsing line 2 column 6 of config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+Caused by: org.xml.sax.SAXParseException: La cible de l'instruction de traitement correspondant à "[xX][mM][lL]" n'est pas autorisée.
+

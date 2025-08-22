@@ -871,7 +871,7 @@ public class FactureIndividuelResource {
                     .withZone(ZoneId.systemDefault());
             factureIndivAvecDetailDto.getFi().setNumero(formater.format(aujourdhui));
             factureIndivAvecDetailDto.getFi().setInsertDate(currentDate);
-            factureIndivAvecDetailDto.getFi().setEtat(EtatFactureIndiv.GENERE);
+            factureIndivAvecDetailDto.getFi().setEtat(EtatFactureIndiv.IMPORTE);
             factureIndivAvecDetailDto.getFi().setNatureFacture(NatureFacture.PRESTATION);
             factureIndivAvecDetailDto.getFi().setInsertUserId(user.getId());
             factureIndivAvecDetailDto.getFi()
@@ -980,7 +980,7 @@ public class FactureIndividuelResource {
             }
 
         } catch (Exception e) {
-            // throw new BadRequestAlertException("", ENTITY_NAME, e.toString());
+            log.error("❌ Erreur lors de la création de la facture individuelle", e);
             throw new BadRequestAlertException("Echec, enregistrement de la facture.", ENTITY_NAME,
                     "Echec, enregistrement de la facture.");
         }

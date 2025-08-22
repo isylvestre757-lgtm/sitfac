@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.5.xsd">
+
+    <!-- <include file="config/liquibase/changelog/00000000000000_initial_schema.xml" relativeToChangelogFile="false"/>-->
+    <include file="config/liquibase/changelog/20190417160311_added_entity_NatureFacture.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20190417160313_added_entity_DetailFactureGlobal.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20190417160314_added_entity_DetailFactureIndivPresta.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20190417160315_added_entity_Ordonnance.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20190417160316_added_entity_DetailOrdonnance.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20190417160317_added_entity_DetailOrdonnanceMedic.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20190417160318_added_entity_FactureIndividuel.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20190417160319_added_entity_FactureGlobale.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20190527104957_added_entity_EnrolUser.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20190529155635_added_entity_Pathologie.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20190529160349_added_entity_FactureindividuellePathologie.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20190603123837_added_entity_DetailOrdonnancePresta.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20190610111106_added_entity_OrdonnanceTraitement.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20190623175107_added_entity_LogTraitementFactIndiv.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20190623175531_added_entity_MotifRejetFacture.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20190718184047_added_entity_FactureIndividuelRejet.xml" relativeToChangelogFile="false"/>  
+    <include file="config/liquibase/changelog/20191029190205_added_entity_TraitementFacture.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20191216105927_added_entity_TypeClient.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20191216111214_added_entity_Client.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20200420164602_added_entity_RendezVous.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20201124115503_added_entity_FactureGlobaleRejet.xml" relativeToChangelogFile="false"/>  
+    
+    <include file="config/liquibase/changelog/20210714091907_added_entity_Services.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20210714132157_added_entity_PrestataireSoins.xml" relativeToChangelogFile="false"/>
+    <!-- jhipster-needle-liquibase-add-changelog - JHipster will add liquibase changelogs here -->
+    <include file="config/liquibase/changelog/20190417160313_added_entity_constraints_DetailFactureGlobal.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20190417160314_added_entity_constraints_DetailFactureIndivPresta.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20190417160316_added_entity_constraints_DetailOrdonnance.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20190417160317_added_entity_constraints_DetailOrdonnanceMedic.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20190529160349_added_entity_constraints_FactureindividuellePathologie.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20190603123837_added_entity_constraints_DetailOrdonnancePresta.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20190610111106_added_entity_constraints_OrdonnanceTraitement.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20190623175107_added_entity_constraints_LogTraitementFactIndiv.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20190718184047_added_entity_constraints_FactureIndividuelRejet.xml" relativeToChangelogFile="false"/>   
+    <include file="config/liquibase/changelog/20191029190205_added_entity_constraints_TraitementFacture.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20191216111214_added_entity_constraints_Client.xml" relativeToChangelogFile="false"/>
+    <!-- jhipster-needle-liquibase-add-constraints-changelog - JHipster will add liquibase constraints changelogs here -->
+    <include file="config/liquibase/changelog/20201124115503_added_entity_constraints_FactureGlobaleRejet.xml" relativeToChangelogFile="false"/>   
+    
+</databaseChangeLog>
